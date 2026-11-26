@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (37)</title>
+        <pubDate>Thu, 26 Nov 2026 05:23:25 GMT</pubDate>
+        <sparkle:version>37</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>Much less OSC traffic to the Eos console, and a steadier browser, playback and export.</p><ul><li>Program Feed now asks the console for only the OSC it uses. The console no longer sends it the command line, softkeys and fade progress on every key press and fade.</li><li>When cues are recorded, edited or deleted on the console, Program Feed asks for only those cues instead of downloading the whole list again.</li><li>Opening recordings quickly one after another no longer leaves one recording on screen while another plays, and opening a show never waits on a busy drive.</li><li>Seeking near the end of a recording while shuttling comes to rest at normal speed, and the sound plays out to the end.</li><li>Export writes the file under a hidden name until it&#x27;s finished, and cleans up after an export that didn&#x27;t finish.</li><li>The browser copes better with cloud downloads, links, hidden files, unreadable folders and recordings still being written. Renaming part of a group keeps the group open.</li><li>The timeline, analysis and cue scans use less of the Mac while running.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-37/ProgramFeed-0.1.10-37.zip" type="application/octet-stream" sparkle:edSignature="34cRwkd+fvF/VCliESp3lOzkpT/lSGe7j85NKB64oZM9Y9ryL+twQKpGsbcsyvl4A4V3crQAzvdfnCYtbYRSDg==" length="9186372"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (36)</title>
         <pubDate>Thu, 19 Nov 2026 05:05:25 GMT</pubDate>
         <sparkle:version>36</sparkle:version>
