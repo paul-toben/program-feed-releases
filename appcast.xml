@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (39)</title>
+        <pubDate>Sun, 29 Nov 2026 19:05:28 GMT</pubDate>
+        <sparkle:version>39</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>Cue detection is more dependable, and keeps going while you work elsewhere in the app.</p><ul><li>Detect Cues now keeps scanning when you open another recording. Its progress shows again when you go back, and the result is saved to the show folder when it finishes. If several scans are running, the newest one reads first and the others wait their turn.</li><li>Cue overlays with a stray mark before &quot;Cue&quot; are now read correctly instead of stopping the scan after a few seconds.</li><li>When a scan gives up, the inspector now says why, shows what it read most often, and puts Set Up… right beside it.</li><li>Fixed a glitch in the marker list and the Timecode Report when rows were added in several places at once, such as when you clear a search.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-39/ProgramFeed-0.1.10-39.zip" type="application/octet-stream" sparkle:edSignature="wCp3WMTysAy0EHdt6KC+gksGMGjOaDGV4qB89F7QillGMIj7Vx71iZPRWzb485QUos/P9RN9xG6D/4P5oyzSDQ==" length="9339224"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (38)</title>
         <pubDate>Sun, 29 Nov 2026 03:02:24 GMT</pubDate>
         <sparkle:version>38</sparkle:version>
