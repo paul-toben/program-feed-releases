@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (38)</title>
+        <pubDate>Sun, 29 Nov 2026 03:02:24 GMT</pubDate>
+        <sparkle:version>38</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>More control over when Program Feed downloads cues from Eos, and a more useful log.</p><ul><li>New: Settings ▸ Connections ▸ Eos ▸ Download cues, Automatically or Only when I ask (also in the Eos popover). With Only when I ask, cues come only from Download Cues, and the popovers say when the console&#x27;s cues have changed since.</li><li>A cue edited on the console while Program Feed is already updating is fetched again afterward, and a change on the console no longer cuts a whole cue download short.</li><li>A recording whose cues couldn&#x27;t be read is remembered on this Mac, so it isn&#x27;t scanned again at every launch.</li><li>The log now records your settings at launch and each change, the show&#x27;s settings, and more detail about the Eos connection, to help with support.</li><li>A Software Update alert is no longer reported as a hang.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-38/ProgramFeed-0.1.10-38.zip" type="application/octet-stream" sparkle:edSignature="dhFISCrNVsnFy/sFCGkKM7nh9487Y2VQgi5MlKcBa7OITXojUAh2uv/fLEoBfDU9uPlQ9T5U0bP5wTDdtAobBg==" length="9287996"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (37)</title>
         <pubDate>Thu, 26 Nov 2026 05:23:25 GMT</pubDate>
         <sparkle:version>37</sparkle:version>
