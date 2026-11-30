@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (40)</title>
+        <pubDate>Mon, 30 Nov 2026 21:38:40 GMT</pubDate>
+        <sparkle:version>40</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>A fix for the Export window on macOS 27.</p><ul><li>The Start and End boxes in the Export window fit their contents again. On macOS 27 the row of choices (Start, Time, Timecode, Cue, Marker) ran out past the edges of each box and cut off the fields below it.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-40/ProgramFeed-0.1.10-40.zip" type="application/octet-stream" sparkle:edSignature="YT/BcBzUvzFAeQPSFbpUtmPSi4eEkm/adoe3nGcixkp5GEEZsVAj34DVOlKtEvdBDsWrU30GcK9DOpWF1/tkCA==" length="9341713"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (39)</title>
         <pubDate>Sun, 29 Nov 2026 19:05:28 GMT</pubDate>
         <sparkle:version>39</sparkle:version>
