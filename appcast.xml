@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (41)</title>
+        <pubDate>Wed, 02 Dec 2026 19:35:31 GMT</pubDate>
+        <sparkle:version>41</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>This update fixes AirPods that stayed silent after reconnecting.</p><ul><li>AirPods and other Bluetooth outputs that finish connecting a moment after they appear are now played to. Before, they could show as selected but stay silent until Refresh Audio Devices.</li><li>Refresh Audio Devices is now also in the mixer&#x27;s ⋯ menu, below Delete Routing Preset.</li><li>The log now says when an audio output is connected but not ready to play yet, and why, to help diagnose audio problems.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-41/ProgramFeed-0.1.10-41.zip" type="application/octet-stream" sparkle:edSignature="hWewoluzCgzKvVWdhOzwFpFFsmw2kXpFFzn95L0s/+18iLb1f1euUBBGG1czxOtVre85jeQJqdxmHEt94ULQDQ==" length="9350427"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (40)</title>
         <pubDate>Mon, 30 Nov 2026 21:38:40 GMT</pubDate>
         <sparkle:version>40</sparkle:version>
