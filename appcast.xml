@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (42)</title>
+        <pubDate>Thu, 03 Dec 2026 04:48:33 GMT</pubDate>
+        <sparkle:version>42</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>Opening a take that is still arriving from another computer no longer shows an error.</p><ul><li>A recording synced through Dropbox can look finished between two bursts of syncing. Opened then, it used to say &quot;Couldn&#x27;t open … AVFoundation couldn&#x27;t read it&quot;. Now it&#x27;s marked REC in the browser and opens by itself once the rest has arrived.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-42/ProgramFeed-0.1.10-42.zip" type="application/octet-stream" sparkle:edSignature="agiB6tbO6vsrzHEubnZtxfBzg4GhJlkGLzg//7E0ktEgNc28CTUbS+8zRjdmZE6V94NTqqPNg6hxM+EP30T8DQ==" length="9356041"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (41)</title>
         <pubDate>Wed, 02 Dec 2026 19:35:31 GMT</pubDate>
         <sparkle:version>41</sparkle:version>
