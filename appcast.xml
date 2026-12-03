@@ -3,6 +3,15 @@
   <channel>
     <title>Program Feed</title>
     <item>
+        <title>Version 0.1.10 (43)</title>
+        <pubDate>Thu, 03 Dec 2026 15:41:12 GMT</pubDate>
+        <sparkle:version>43</sparkle:version>
+        <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p>A steadier browser list when your recordings folder changes underneath you.</p><ul><li>Re-sorting the browser, or a folder that Dropbox keeps changing, no longer risks an internal list error; the list redraws and keeps the selected recording in view.</li><li>The diagnostics log now notes how the browser&#x27;s list changed, which helps us track down any remaining list problems.</li></ul>]]></description>
+        <enclosure url="https://github.com/paul-toben/program-feed-releases/releases/download/v0.1.10-43/ProgramFeed-0.1.10-43.zip" type="application/octet-stream" sparkle:edSignature="8lT3XeuercQJiEZuy720pahF7eLbCt1JkvkcgA/EH2gIHOdEIxnTMUBpGw3JanBtjHqcHoM00b7lMH+FN8RbAw==" length="9383388"/>
+    </item>
+    <item>
         <title>Version 0.1.10 (42)</title>
         <pubDate>Thu, 03 Dec 2026 04:48:33 GMT</pubDate>
         <sparkle:version>42</sparkle:version>
